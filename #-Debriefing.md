@@ -10,11 +10,11 @@ Versie: 1
 - Nikky Lenstra, nikky@fronteer.com
 
 ## Achtergrondinformatie 
-Coding the Curbs is een initiatief van Fronteer and The Future Mobility Network. De startup zorgt ervoor dat parkeerplekken en laad- en losplaatsen te reserveren zijn. <br>
+Coding the Curbs is een initiatief van Fronteer and The Future Mobility Network. De startup zorgt ervoor dat parkeerplekken en laad- en losplaatsen te reserveren zijn. 
 
-Door de groei en verdichting worden steden steeds ontoegankelijker. Coding the Curbs legt een digitale laag over de fysieke infrastructuur om zo de stad klaar te stomen voor de toekomst. <br>
+Door de groei en verdichting worden steden steeds ontoegankelijker. Coding the Curbs legt een digitale laag over de fysieke infrastructuur om zo de stad klaar te stomen voor de toekomst. 
 
-Door een verkenning van de omgeving te maken, brengen ze in kaart in welke straat of wijk het coderen van de stoep waarde heeft. Denk hierbij aan straten met potentiële dubbelfuncties, waar overdag gewinkeld wordt en ’s avonds horeca is. Of de situatie rondom basisscholen en sportverenigingen, waar duidelijke piekmomenten in de vervoersbewegingen zijn en vervolgens de rest van de dag weinig. Vervolgens ‘coden’ ze de ‘curb’. Door continu te monitoren ontdekken ze gebruikspatronen en wordt er bijgestuurd waar nodig. <br>
+Door een verkenning van de omgeving te maken, brengen ze in kaart in welke straat of wijk het coderen van de stoep waarde heeft. Denk hierbij aan straten met potentiële dubbelfuncties, waar overdag gewinkeld wordt en ’s avonds horeca is. Of de situatie rondom basisscholen en sportverenigingen, waar duidelijke piekmomenten in de vervoersbewegingen zijn en vervolgens de rest van de dag weinig. Vervolgens ‘coden’ ze de ‘curb’. Door continu te monitoren ontdekken ze gebruikspatronen en wordt er bijgestuurd waar nodig. 
 
 Coding the Curbs richt zich op het digitaliseren van de gebouwde omgeving en het multi-functioneel inrichten van die omgeving. Daardoor vinden slimme voertuigen efficiënter hun weg in de stad, wordt er ruimte gecreëerd voor voetgangers en fietsers en worden dure vierkante meters meervoudig gebruikt.
 
