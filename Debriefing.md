@@ -1,8 +1,8 @@
 # Debriefing 
-Team: Daphne Zwuup, Chaan Soekana
-Datum: 11 januari 2022
-Project: Redesign Coding the Curbs Website
-Opdrachtgever:  Iskandar Tange
+Team: Daphne Zwuup, Chaan Soekana </br>
+Datum: 11 januari 2022 </br>
+Project: Redesign Coding the Curbs Website </br>
+Opdrachtgever:  Iskandar Tange </br>
 Versie: 1 
 
 ## Contactgegevens 
