@@ -1,0 +1,1 @@
+Tijdens de briefing hebben we heel veel input gekregen
